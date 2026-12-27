@@ -1,2 +1,5 @@
-# Happy Maau Studios redirect
-Publish main / (root). Test the temporary GitHub Pages address. It redirects to https://mathref.app/ (which may still be the old site until cutover). Later configure happymaaustudios.com as the custom domain. This is a browser-based redirect, not an HTTP 301.
+# Happy Maau Studios
+
+Creators of Math Ref. Making math and science accessible since 2008.
+
+This repository redirects the official Happy Maau Studios website to [Math Ref](https://mathref.app).
